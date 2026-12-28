@@ -1,0 +1,49 @@
+# HyperOS Leica Camera for Xiaomi 12 (cupid)
+
+HyperOS Camera 6.2 with the Leica styles, as a root module for AOSP based ROMs on cupid.
+
+**This is a beta.** The camera app was tested on one Xiaomi 12, built into an Evolution X (Android 17)
+ROM. The module itself has not been installed on a phone yet. Make a backup first, and please report
+what works and what does not.
+
+[Türkçe](README.tr.md)
+
+## What was seen working on the test phone
+
+- Photo and video, with correct colors
+- Night mode
+- Portrait, front and rear, with background blur in the saved photo (tested on the build before the
+  new animations)
+- Leica watermark
+- New animations: the camera opens with shutter blades, photos and videos fly into the gallery icon
+
+## Requirements
+
+- Xiaomi 12 (cupid). The installer stops on other devices.
+- An AOSP based ROM on Android 16 or 17. Only Android 17 was tested.
+- KernelSU or a KernelSU based root manager. Magisk and APatch were not tested.
+
+## Install
+
+1. If your ROM already has a Xiaomi camera that you updated yourself, open
+   Settings > Apps > Camera > menu > Uninstall updates.
+2. Remove any other Xiaomi or Leica camera module and reboot.
+3. Download the zip from [Releases](../../releases), install it in your root manager and reboot.
+
+To go back, remove the module and reboot. If the phone does not start, boot into safe mode or use your
+root manager's recovery option to disable modules.
+
+## Known issues
+
+- The first time the camera opens, the shutter blades may not appear and the preview can be white for
+  a moment.
+- The shutter blades on capture only appear in Photo mode.
+- If red and blue are swapped in photos, your ROM is probably missing a camera color fix. Please report it.
+
+## Reporting a problem
+
+Right after the problem happens, press the module's **Action** button in the root manager. It saves
+`Download/leica-cupid-log.txt`. Read it, then attach it to a new [issue](../../issues) with your ROM
+name, Android version and what you did.
+
+HyperOS Camera and its libraries belong to Xiaomi. Not affiliated with Xiaomi. Use at your own risk.
