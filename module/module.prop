@@ -1,7 +1,7 @@
 id=cupid-hyperos-leica-camera
 name=HyperOS Leica Camera for Xiaomi 12 (cupid)
-version=v1.0-beta1
-versionCode=101
+version=v1.0-beta2
+versionCode=102
 author=Ahmet033
 description=BETA. HyperOS Camera 6.2 with the Leica styles for Xiaomi 12 (cupid) on AOSP-based Android 16 and 17 ROMs. If the camera or the phone misbehaves, disable the module and reboot.
 updateJson=https://raw.githubusercontent.com/yildizahmet033-commits/cupid-hyperos-leica-camera/main/update.json
