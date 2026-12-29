@@ -42,6 +42,8 @@ kapat ve yeniden başlat. Deneme telefonunda bu gerekti.
 
 - Kameranın ilk açılışında diyafram çıkmayabilir ve önizleme kısa süre beyaz görünebilir.
 - Çekim sırasındaki diyafram yalnız Fotoğraf modunda çıkar.
+- Beautify (güzelleştirme) açıkken ön kamera önizlemesi yeşil oluyorsa özel Adreno GPU sürücüsü modülünü
+  kapat ve yeniden başlat. Deneme telefonunda sorun böyle düzeldi.
 - Fotoğraflarda kırmızı ile mavi yer değiştiriyorsa büyük olasılıkla ROM'unda kamera renk düzeltmesi
   eksiktir. Lütfen bildir.
 

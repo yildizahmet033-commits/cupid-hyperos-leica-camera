@@ -45,6 +45,8 @@ This was needed on the test phone.
 - The first time the camera opens, the shutter blades may not appear and the preview can be white for
   a moment.
 - The shutter blades on capture only appear in Photo mode.
+- If the front camera preview turns green with Beautify on, turn off any custom Adreno GPU driver module and
+  reboot. This fixed it on the test phone.
 - If red and blue are swapped in photos, your ROM is probably missing a camera color fix. Please report it.
 
 ## Reporting a problem
